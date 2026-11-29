@@ -55,5 +55,25 @@ window.REFERUSA_DEALS = [
     url: null,
     status: "coming_soon",
     investment: false
+  },
+  {
+    id: "nordvpn",
+    name: "NordVPN",
+    category: "VPN",
+    offer: null,
+    blurb: "Private internet access and online privacy tools. Link coming once the affiliate account is approved.",
+    url: null,
+    status: "coming_soon",
+    investment: false
+  },
+  {
+    id: "birch-gold",
+    name: "Birch Gold Group",
+    category: "Gold & silver IRA",
+    offer: null,
+    blurb: "A gold and silver IRA company. The affiliate link will be posted here once the program is approved.",
+    url: null,
+    status: "coming_soon",
+    investment: true
   }
 ];

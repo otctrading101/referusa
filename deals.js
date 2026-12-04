@@ -65,5 +65,25 @@ window.REFERUSA_DEALS = [
     url: null,
     status: "coming_soon",
     investment: true
+  },
+  {
+    id: "tradervue",
+    name: "Tradervue",
+    category: "Trading journal",
+    offer: null,
+    blurb: "A trading journal for reviewing and improving your trades. A free plan is available.",
+    url: "https://www.tradervue.com?fpr=referusa-ae2bac",
+    status: "live",
+    investment: false
+  },
+  {
+    id: "toast",
+    name: "Toast",
+    category: "For business owners",
+    offer: null,
+    blurb: "A restaurant point-of-sale system for restaurant owners.",
+    url: "https://toast.partner-experience.com/r/R-4XG6-75IL",
+    status: "live",
+    investment: false
   }
 ];

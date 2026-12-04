@@ -51,19 +51,9 @@ window.REFERUSA_DEALS = [
     name: "OptionStrat",
     category: "Options tools",
     offer: null,
-    blurb: "Options strategy and risk visualization tools. Link coming once the affiliate account is approved.",
-    url: null,
-    status: "coming_soon",
-    investment: false
-  },
-  {
-    id: "nordvpn",
-    name: "NordVPN",
-    category: "VPN",
-    offer: null,
-    blurb: "Private internet access and online privacy tools. Link coming once the affiliate account is approved.",
-    url: null,
-    status: "coming_soon",
+    blurb: "Options strategy builder and visualizer, with free and paid plans.",
+    url: "https://optionstrat.com/patriotstevo",
+    status: "live",
     investment: false
   },
   {

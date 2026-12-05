@@ -61,3 +61,7 @@ Do not put a personal name, home address, or phone number on the site. The publi
 ## TradingView note
 
 The live TradingView URL is the current partner link, including a Black Friday path. If that path stops working, replace `url` in `deals.js` with the current partner link from the TradingView dashboard. The offer language must stay accurate: up to $15 off the next plan for new users who sign up through the link. Do not describe it as a discount on the first purchase unless TradingView changes the terms.
+
+## TrendSpider note
+
+The live TrendSpider URL is https://trendspider.com/?_go=patriotstevo. Audience coupon: code 10TS is 10% off any plan for 12 months. Keep that wording accurate unless TrendSpider changes the terms. FirstPromoter payout is not set yet.

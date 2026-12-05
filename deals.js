@@ -30,10 +30,10 @@ window.REFERUSA_DEALS = [
     id: "trendspider",
     name: "TrendSpider",
     category: "Charting",
-    offer: null,
-    blurb: "Automated technical analysis and charting software for traders. Link coming once the affiliate account is approved.",
-    url: null,
-    status: "coming_soon",
+    offer: "Use code 10TS for 10% off any plan for 12 months",
+    blurb: "Automated technical analysis and charting software for traders. Use code 10TS at checkout for 10% off any plan for 12 months.",
+    url: "https://trendspider.com/?_go=patriotstevo",
+    status: "live",
     investment: false
   },
   {
